@@ -182,6 +182,10 @@ See [ANALYSIS.md](./ANALYSIS.md) for detailed roadmap and feature specifications
 ## Documentation
 
 - [Comprehensive Analysis](./ANALYSIS.md) - Full market analysis, technical specs, and roadmap
+- [Competitive Analysis](./COMPETITIVE_ANALYSIS.md) - Deep dive into 10+ competitors and how we beat them
+- [Implementation Guide](./IMPLEMENTATION_GUIDE.md) - Step-by-step code examples for superior features
+- [Quick Start Guide](./QUICK_START.md) - Get started coding in under an hour
+- [Recommendations](./RECOMMENDATIONS.md) - Key decisions and best practices
 - [Architecture](./docs/ARCHITECTURE.md) - System design and data flow
 - [API Documentation](./docs/API.md) - API endpoints and usage
 - [Contributing](./CONTRIBUTING.md) - How to contribute
